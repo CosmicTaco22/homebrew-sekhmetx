@@ -1,8 +1,8 @@
 cask "sekhmetx" do
   arch arm: "arm64"
 
-  version "0.9.49"
-  sha256 "b108215abcc11a1658fb27c647ef2246bb6797c87e300049b0830199c34403cc"
+  version "0.9.50"
+  sha256 "b8fa5b98d892c8c20ca11f22740ad04f4abe39a965eccfb6225573e67008c3a8"
 
   url "https://github.com/CosmicTaco22/SekhmetX/releases/download/v#{version}/sekhmetx-v#{version}-macos-#{arch}-app.zip",
       verified: "github.com/CosmicTaco22/SekhmetX/"
